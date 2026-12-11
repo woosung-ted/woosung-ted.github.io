@@ -1,0 +1,79 @@
+[DupRemove 서비스 약관 / DupRemove Terms of Service]
+
+==================== 한국어 ====================
+
+시행일: 2027년 1월 1일
+
+1. 약관의 적용
+이 약관은 Gaegulsoft(이하 "개발자")가 Google Play를 통해 제공하는 Android 앱 DupRemove(이하 "앱")의 이용에 적용됩니다. 앱을 설치하거나 이용하면 이 약관에 동의한 것으로 봅니다.
+
+2. 앱이 하는 일
+앱은 이용자가 허용한 기기 저장소를 검색해 내용이 같은 중복 파일을 찾고, 파일 종류별 사용량을 보여 주며, 이용자가 고른 파일을 삭제하는 기능을 제공합니다. 파일 검색과 비교는 기기 안에서만 이루어지며, 파일 내용을 개발자에게 보내지 않습니다.
+
+3. 파일 삭제
+앱에서 삭제한 파일은 휴지통을 거치지 않고 영구히 지워지며 되돌릴 수 없습니다. 어떤 파일을 지울지는 이용자가 고르므로, 삭제하기 전에 목록을 확인하고 중요한 파일은 미리 백업해 주세요.
+
+4. 요금과 광고
+앱은 무료이며, 앱 안에 Google AdMob 광고가 표시됩니다. 광고와 앱 이용 통계(Firebase Analytics)를 위한 데이터 처리에 대해서는 개인정보처리방침(https://woosung-ted.github.io/privacy.txt)을 참고하세요.
+
+5. 이용자의 의무
+이용자는 법령이나 다른 사람의 권리를 침해하는 방식으로 앱을 이용하거나, 앱을 역설계·변조·재배포해서는 안 됩니다. 이용자의 파일과 그에 대한 권리는 이용자에게 있습니다.
+
+6. 지식재산권
+앱과 그 디자인, 코드, 상표에 대한 권리는 개발자에게 있습니다. 앱에 포함된 오픈소스 라이브러리는 각 라이선스를 따릅니다.
+
+7. 서비스의 변경과 중단
+개발자는 앱의 기능을 바꾸거나 업데이트할 수 있고, 사전에 알린 뒤 앱 제공을 중단할 수 있습니다.
+
+8. 책임의 제한
+개발자는 앱이 정확하게 작동하도록 노력하지만, 모든 중복 파일을 빠짐없이 찾는다고 보장하지는 않습니다. 법이 허용하는 범위에서 개발자는 고의나 중대한 과실이 없는 한 이용자가 직접 고른 파일의 삭제로 생긴 손해와 앱 이용으로 생긴 간접 손해에 책임을 지지 않습니다. 다만 이 조항은 이용자가 거주하는 국가의 소비자보호법이 보장하는 권리를 제한하지 않습니다.
+
+9. 약관의 변경
+약관을 바꿀 때는 시행일 7일 전까지 이 페이지에 알립니다. 이용자에게 불리한 변경은 30일 전까지 알립니다.
+
+10. 준거법과 분쟁
+이 약관은 대한민국 법을 따릅니다. 다만 EEA·영국 소비자는 거주 국가의 강행 소비자보호 규정과 법원에 따른 권리를 그대로 가집니다.
+
+11. 연락처
+판매자: Gaegulsoft
+이메일: gaegulsoft@gmail.com
+판매자의 법적 이름, 주소, 전화번호는 Google Play의 DupRemove 앱 페이지에 있는 판매자 정보에서 확인할 수 있습니다.
+
+==================== English ====================
+
+Effective date: January 1, 2027
+
+1. Scope
+These Terms apply to your use of DupRemove (the "App"), an Android app offered on Google Play by Gaegulsoft (the "Developer"). By installing or using the App, you agree to these Terms.
+
+2. What the App does
+The App scans the device storage you allow it to access, finds files with identical content, shows storage use by file type, and deletes the files you choose. Scanning and comparison happen only on your device, and the App does not send file contents to the Developer.
+
+3. Deleting files
+Files you delete in the App are removed permanently, without going to a trash folder, and cannot be restored. You choose which files to delete, so please review the list before deleting and back up important files first.
+
+4. Price and advertising
+The App is free and shows Google AdMob ads. See the Privacy Policy (https://woosung-ted.github.io/privacy.txt) for how data is handled for ads and for app usage statistics (Firebase Analytics).
+
+5. Your responsibilities
+You may not use the App in a way that breaks the law or infringes others' rights, or reverse engineer, modify or redistribute the App. You keep all rights to your files.
+
+6. Intellectual property
+The App, its design, code and trademarks belong to the Developer. Open source libraries included in the App are governed by their own licenses.
+
+7. Changes to the App
+The Developer may change or update the App, and may stop offering it after giving notice.
+
+8. Limitation of liability
+The Developer works to make the App accurate but does not guarantee that it finds every duplicate file. To the extent the law allows, the Developer is not liable for losses from deleting files you selected, or for indirect damages from using the App, except in cases of intent or gross negligence. Nothing in these Terms limits your rights under the consumer protection laws of the country where you live.
+
+9. Changes to these Terms
+The Developer will post changes on this page at least 7 days before they take effect, or 30 days before for changes that are less favorable to you.
+
+10. Governing law
+These Terms are governed by the laws of the Republic of Korea. Consumers in the EEA and the UK keep the protection of the mandatory laws and courts of their country of residence.
+
+11. Contact
+Trader: Gaegulsoft
+Email: gaegulsoft@gmail.com
+The trader's legal name, address and phone number are shown in the trader information on DupRemove's Google Play page.
